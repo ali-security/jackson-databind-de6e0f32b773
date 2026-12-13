@@ -4,6 +4,8 @@ Project: jackson-databind
 === Releases === 
 ------------------------------------------------------------------------
 
+#3328: Possible DoS issue
+
 2.10.5.1 (02-Dec-2020)
 
 #2589: `DOMDeserializer`: setExpandEntityReferences(false) may not prevent
